@@ -1,0 +1,1 @@
+Not really sure what goes here yet. Many of the components will be the same as V1(most notably, the Atmega328p) but there may be slight variances in _how_ the components are arranged. Maybe a dedicated PCB, maybe a few extra buttons, it's hard to say for sure.
